@@ -14,7 +14,8 @@ This repository holds the full paper and everything needed to reproduce its numb
 
 | الملف / File | الوصف / Description |
 |---|---|
-| `حين تختفي النقاط - هيلة الحجي.docx` | البحث كاملاً / The full paper (Arabic, Word) |
+| `حين تختفي النقاط - هيلة الحجي.pdf` | البحث كاملاً / The full paper (PDF) |
+| `حين تختفي النقاط - هيلة الحجي.docx` | البحث كاملاً / The full paper (Word) |
 | `rasm.py` | أداة تحويل النص المعجم إلى الرسم المجرد / Converts dotted Arabic to undotted rasm |
 | `dataset.py`, `dataset.json` | 45 جملة و20 سؤالاً / 45 sentences and 20 questions |
 | `prompt_restore_A.txt`, `prompt_restore_B.txt` | طلبا الإعجام بترتيبين عشوائيين / Re-dotting prompts, two shuffled orders |
